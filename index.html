@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tebranish va siljish effektlari</title>
+    
+    <style>
+        /* Umumiy sahifa ko'rinishi */
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0;
+            padding: 20px;
+        }
+        
+        .card {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            text-align: center;
+            max-width: 500px;
+        }
+        
+        h1 {
+            color: #333;
+            margin-bottom: 30px;
+        }
+        
+        /* Asosiy sozlar uchun umumiy stil */
+        .soz {
+            display: inline-block;
+            font-size: 28px;
+            font-weight: bold;
+            padding: 15px 25px;
+            margin: 15px;
+            background-color: #4CAF50;
+            color: white;
+            border-radius: 12px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+        
+        /* 1-EFFEKT: O'ngga siljish */
+        .siljish-ong:hover {
+            transform: translateX(12px);
+            background-color: #45a049;
+        }
+        
+        /* 2-EFFEKT: Chapga siljish */
+        .siljish-chap:hover {
+            transform: translateX(-12px);
+            background-color: #2196F3;
+        }
+        
+        /* 3-EFFEKT: Yuqoriga siljish */
+        .siljish-yuqori:hover {
+            transform: translateY(-10px);
+            background-color: #ff9800;
+        }
+        
+        /* 4-EFFEKT: Pastga siljish */
+        .siljish-past:hover {
+            transform: translateY(8px);
+            background-color: #9c27b0;
+        }
+        
+        /* 5-EFFEKT: Tebranish (shake) */
+        .tebranish:hover {
+            animation: silk 0.4s ease-in-out;
+            background-color: #f44336;
+        }
+        
+        /* 6-EFFEKT: Kuchli tebranish */
+        .tebranish-kuchli:hover {
+            animation: silkKuchli 0.5s ease-in-out;
+            background-color: #e91e63;
+        }
+        
+        /* 7-EFFEKT: Aylanib siljish */
+        .aylanib-siljish:hover {
+            transform: translateX(10px) rotate(5deg);
+            background-color: #00bcd4;
+        }
+        
+        /* Animatsiyalar */
+        @keyframes silk {
+            0% { transform: translateX(0); }
+            25% { transform: translateX(-8px); }
+            50% { transform: translateX(8px); }
+            75% { transform: translateX(-4px); }
+            100% { transform: translateX(0); }
+        }
+        
+        @keyframes silkKuchli {
+            0% { transform: translateX(0) translateY(0); }
+            20% { transform: translateX(-10px) translateY(-5px); }
+            40% { transform: translateX(10px) translateY(5px); }
+            60% { transform: translateX(-8px) translateY(-3px); }
+            80% { transform: translateX(8px) translateY(3px); }
+            100% { transform: translateX(0) translateY(0); }
+        }
+        
+        /* Izoh */
+        .info {
+            margin-top: 30px;
+            padding: 15px;
+            background-color: #f0f0f0;
+            border-radius: 10px;
+            color: #555;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <h1>🎨 Hover Effektlari</h1>
+    <p><i>✦ Sichqonchani so'zlar ustiga olib boring ✦</i></p>
+    
+    <!-- Turli effektlarga ega so'zlar -->
+    <div class="soz siljish-ong">➡️ O'ngga siljiydi</div>
+    <div class="soz siljish-chap">⬅️ Chapga siljiydi</div>
+    <div class="soz siljish-yuqori">⬆️ Yuqoriga siljiydi</div>
+    <div class="soz siljish-past">⬇️ Pastga siljiydi</div>
+    <div class="soz tebranish">🌀 Tebranadi</div>
+    <div class="soz tebranish-kuchli">💥 Kuchli tebranadi</div>
+    <div class="soz aylanib-siljish">🔄 Aylanib siljiydi</div>
+    
+    <div class="info">
+        <strong>📌 Qanday ishlaydi:</strong><br>
+        CSS da <code>:hover</code> va <code>transform</code> xususiyati ishlatilgan.<br>
+        <code>translateX()</code> → gorizontal siljitadi<br>
+        <code>translateY()</code> → vertikal siljitadi<br>
+        <code>@keyframes</code> → tebranish animatsiyasi uchun
+    </div>
+</div>
+
+</body>
+</html>
